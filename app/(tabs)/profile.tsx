@@ -48,7 +48,7 @@ import {
 // ==========================================
 // BACKEND API URL (Sync with History)
 // ==========================================
-const API_URL = "http://172.16.24.252:5000/api";
+const API_URL = "https://sharemeal-backend-2hp9.onrender.com/api";
 
 // ==========================================
 // COLORS (Premium Theme)

@@ -16,7 +16,7 @@ import {
 // ==========================================
 // BACKEND API URL
 // ==========================================
-const API_URL = "http://172.16.24.252:5000/api";
+const API_URL = "https://sharemeal-backend-2hp9.onrender.com/api";
 
 // ==========================================
 // COLORS (Premium Theme Sync)
@@ -140,7 +140,7 @@ export default function HistoryScreen() {
 
   return (
     <View style={styles.container}>
-      <StatusBar barStyle="dark-content" backgroundColor="#F8FAFC" />
+      <StatusBar barStyle="dark-content" />
 
       <ScrollView
         showsVerticalScrollIndicator={false}

@@ -5,7 +5,7 @@ import { ArrowLeft, Building2, CheckCircle, FileText, Mail, MapPin, XCircle } fr
 import { useCallback, useState } from "react";
 import { ActivityIndicator, Alert, FlatList, Image, Modal, StatusBar, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 
 type NGO = {
   _id: string;

@@ -5,7 +5,7 @@ import { Activity, CheckCircle2, Leaf, MapPin, Package, Users } from "lucide-rea
 import { useCallback, useState } from "react";
 import { ActivityIndicator, Platform, ScrollView, StatusBar, StyleSheet, Text, View } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 
 export default function ImpactScreen() {
   const [stats, setStats] = useState({ meals: 0, co2: 0, people: 0 });

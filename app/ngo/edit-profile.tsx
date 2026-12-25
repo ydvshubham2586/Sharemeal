@@ -4,18 +4,18 @@ import { useRouter } from 'expo-router';
 import { ArrowLeft, Save } from 'lucide-react-native';
 import { useEffect, useState } from 'react';
 import {
-  ActivityIndicator,
-  Alert,
-  ScrollView,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View
+    ActivityIndicator,
+    Alert,
+    ScrollView,
+    StyleSheet,
+    Text,
+    TextInput,
+    TouchableOpacity,
+    View
 } from 'react-native';
 
 // ✅ Apna Backend IP
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 
 export default function EditProfileScreen() {
   const router = useRouter();

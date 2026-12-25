@@ -5,7 +5,7 @@ import { ArrowLeft, CalendarCheck, CheckCircle2, ChevronRight, MapPin, Package }
 import { useEffect, useState } from "react";
 import { ActivityIndicator, FlatList, StatusBar, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 const PRIMARY = "#059669";
 const BACKGROUND = "#F8FAFC";
 

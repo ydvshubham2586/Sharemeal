@@ -2,33 +2,33 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import axios from "axios";
 import { useFocusEffect } from "expo-router"; // ✅ Tab refresh ke liye
 import {
-  CheckCircle2,
-  Clock3,
-  MapPin,
-  Package,
-  Phone,
-  Route,
-  Search,
-  Sparkles,
-  Truck,
-  UserRound,
-  X,
+    CheckCircle2,
+    Clock3,
+    MapPin,
+    Package,
+    Phone,
+    Route,
+    Search,
+    Sparkles,
+    Truck,
+    UserRound,
+    X,
 } from "lucide-react-native";
 import { useCallback, useMemo, useState } from "react";
 import {
-  Alert,
-  Linking,
-  ScrollView,
-  StatusBar,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View,
+    Alert,
+    Linking,
+    ScrollView,
+    StatusBar,
+    StyleSheet,
+    Text,
+    TextInput,
+    TouchableOpacity,
+    View,
 } from "react-native";
 
 // ✅ APNA LAPTOP KA IPv4 ADDRESS YAHAN DAALEIN (Jo pichli file mein tha)
-const BASE_URL = "http://172.16.24.252:5000"; 
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com"; 
 
 type PickupStatus = "Pending" | "In Progress" | "Completed";
 

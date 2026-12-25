@@ -1,30 +1,30 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import axios from "axios";
 import {
-  CheckCircle2,
-  Clock3,
-  Filter,
-  MapPin,
-  Package,
-  Search,
-  ShoppingBag,
-  Sparkles,
-  Truck,
-  Utensils,
-  X,
+    CheckCircle2,
+    Clock3,
+    Filter,
+    MapPin,
+    Package,
+    Search,
+    ShoppingBag,
+    Sparkles,
+    Truck,
+    Utensils,
+    X,
 } from "lucide-react-native";
 import React, { useEffect, useMemo, useState } from "react";
 import {
-  Alert,
-  ScrollView,
-  StatusBar,
-  StyleSheet,
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View,
+    Alert,
+    ScrollView,
+    StatusBar,
+    StyleSheet,
+    Text,
+    TextInput,
+    TouchableOpacity,
+    View,
 } from "react-native";
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 
 /* =========================================================
    TYPES

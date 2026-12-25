@@ -3,41 +3,41 @@ import axios from "axios";
 import * as ImagePicker from "expo-image-picker";
 import { router, useFocusEffect } from "expo-router";
 import {
-  Bell,
-  Camera,
-  CarFront,
-  CheckCircle2,
-  ChevronDown,
-  ChevronRight,
-  ChevronUp,
-  Cog,
-  FileBadge,
-  Globe,
-  LogOut,
-  MapPin,
-  Moon,
-  Navigation,
-  ShieldCheck,
-  UploadCloud,
-  UserRound
+    Bell,
+    Camera,
+    CarFront,
+    CheckCircle2,
+    ChevronDown,
+    ChevronRight,
+    ChevronUp,
+    Cog,
+    FileBadge,
+    Globe,
+    LogOut,
+    MapPin,
+    Moon,
+    Navigation,
+    ShieldCheck,
+    UploadCloud,
+    UserRound
 } from "lucide-react-native";
 import { useCallback, useState } from "react";
 import {
-  ActivityIndicator,
-  Alert,
-  Image,
-  Platform,
-  ScrollView,
-  StatusBar,
-  StyleSheet,
-  Switch, // ✅ FIXED: Added Switch import here
-  Text,
-  TextInput,
-  TouchableOpacity,
-  View
+    ActivityIndicator,
+    Alert,
+    Image,
+    Platform,
+    ScrollView,
+    StatusBar,
+    StyleSheet,
+    Switch, // ✅ FIXED: Added Switch import here
+    Text,
+    TextInput,
+    TouchableOpacity,
+    View
 } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000"; 
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com"; 
 const PRIMARY = "#059669";
 const BACKGROUND = "#F8FAFC";
 const TEXT_MAIN = "#0F172A";

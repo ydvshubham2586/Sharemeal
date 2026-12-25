@@ -5,7 +5,7 @@ import { Fuel, Gift, Shirt, Ticket, TrendingUp } from "lucide-react-native";
 import { useCallback, useState } from "react";
 import { ActivityIndicator, Platform, ScrollView, StatusBar, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 
 export default function RewardsScreen() {
   const [points, setPoints] = useState(0);

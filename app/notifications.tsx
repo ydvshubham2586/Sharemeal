@@ -14,7 +14,7 @@ import {
   View
 } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000";
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com";
 const PRIMARY = "#10B981"; // Green color
 const TEXT_MAIN = "#0F172A";
 const TEXT_MUTED = "#64748B";

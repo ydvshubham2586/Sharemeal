@@ -2,37 +2,37 @@ import AsyncStorage from "@react-native-async-storage/async-storage";
 import axios from "axios";
 import { router, useFocusEffect } from "expo-router";
 import {
-  Building2,
-  CheckCircle2,
-  ChevronRight,
-  Clock,
-  MapPin,
-  Navigation,
-  Package,
-  Power,
-  Route,
-  Timer,
-  Truck,
-  UserRound,
-  X,
+    Building2,
+    CheckCircle2,
+    ChevronRight,
+    Clock,
+    MapPin,
+    Navigation,
+    Package,
+    Power,
+    Route,
+    Timer,
+    Truck,
+    UserRound,
+    X,
 } from "lucide-react-native";
 import { useCallback, useEffect, useState } from "react";
 import {
-  Alert,
-  Image,
-  Linking,
-  Modal,
-  Platform,
-  ScrollView,
-  StatusBar,
-  StyleSheet,
-  Switch,
-  Text,
-  TouchableOpacity,
-  View,
+    Alert,
+    Image,
+    Linking,
+    Modal,
+    Platform,
+    ScrollView,
+    StatusBar,
+    StyleSheet,
+    Switch,
+    Text,
+    TouchableOpacity,
+    View,
 } from "react-native";
 
-const BASE_URL = "http://172.16.24.252:5000"; 
+const BASE_URL = "https://sharemeal-backend-2hp9.onrender.com"; 
 
 const PRIMARY = "#059669";
 const DARK_GREEN = "#064E3B";
