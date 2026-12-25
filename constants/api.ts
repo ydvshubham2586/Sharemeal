@@ -1,1 +1,1 @@
-export const API_BASE_URL = "http://172.16.24.252:5000/api";
+export const API_BASE_URL = "https://sharemeal-backend-2hp9.onrender.com/api";
